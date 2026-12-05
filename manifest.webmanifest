@@ -1,0 +1,1 @@
+{"name":"Photo Animation Studio","short_name":"Photo Studio","description":"Realistic portrait animation studio","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#0b1220","theme_color":"#101827","icons":[{"src":"./assets/icons/app-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}
